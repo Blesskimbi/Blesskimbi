@@ -21,9 +21,9 @@ I build modern web applications, AI-powered solutions, and digital products that
 
 ## Connect With Me
 
-Portfolio: https://everythx.com  
+Portfolio: https://blesskimbi.com  
 LinkedIn: https://www.linkedin.com/in/bless-kimbi-09413936a/  
-Email: blesskimbi439@gmail.com
+Email: blesskimbi10@gmail.com
 
 *"Building, learning, and creating with code."*
 <!---
