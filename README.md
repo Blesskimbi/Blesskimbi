@@ -7,9 +7,11 @@ I build modern web applications, AI-powered solutions, and digital products that
 ## About Me
 
 - Full-Stack Developer passionate about web technologies and AI
+- Tech content creator
 - Computer Science student focused on software engineering
 - Interested in SaaS, RAG systems, and scalable applications
 - Sharing my journey through coding and technology
+- Co- Founder of senix
 
 ## Tech Stack
 
